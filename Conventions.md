@@ -1,5 +1,5 @@
 > * [Here](https://github.com/fdnd-agency/.github/wiki/Conventions) you can find the FDND documentation of this conventions
-
+# Table of contents
 # Common Rules
 * We write **everything** in _English_.
 
