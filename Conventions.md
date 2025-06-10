@@ -1,7 +1,7 @@
 > * [Here](https://github.com/fdnd-agency/.github/wiki/Conventions) you can find the FDND documentation of this conventions
 
 # Common Rules
-* We write **everything** in _English_.
+* We write **everything** in _English_. 🏴󠁧󠁢󠁥󠁮󠁧󠁿
 
 # Issues 
 We want a good title and description for the issues so everything is clear for us and other people, therefore are the following rules:
