@@ -1,4 +1,5 @@
 > * [Here](https://github.com/fdnd-agency/.github/wiki/Conventions) you can find the FDND documentation of this conventions
+> * Most up-to-date code conventions can be [found here](https://github.com/fdnd-agency/visual-thinking/wiki/Conventions)
 
 # Common Rules
 * We write **everything** in _English_. 🏴󠁧󠁢󠁥󠁮󠁧󠁿
