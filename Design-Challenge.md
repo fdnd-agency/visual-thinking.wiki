@@ -10,7 +10,7 @@ Opdrachtgever: Charley Muhren
 ### Design
 
 [Design Rationale](...)  
-[Figma design](...)  
+[Figma design](https://www.figma.com/proto/L6Xz5TeiDxiyCdtvC94zdO/Prototype-Visual-Thinking?page-id=272%3A1359&node-id=272-1360&viewport=758%2C282%2C0.06&t=2mEEgINVUAdkzcvT-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=317%3A1709)  
 
 ### Content 
 
