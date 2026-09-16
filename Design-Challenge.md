@@ -1,9 +1,9 @@
 # Visual Thinking Redesign
 Opdrachtgever: Charley Muhren
 
-“Hoe kan ik studenten meer laten tekenen en ze laten inzien dat een tekening een heel geschikt communicatiemiddel is?” vroeg Charley Muhren, docent aan de HvA en ontwerper van de tekenmethode Tekenen, spelen, delen, zich af voordat ze aan dit platform begon.
+“Hoe kan ik zowel docenten als studenten meer laten tekenen en ze laten inzien dat een tekening een heel geschikt communicatie- en leermiddel is?” vroeg Charley Muhren, docent aan de HvA en ontwerper van de tekenmethode Tekenen, spelen, delen, zich af voordat ze aan dit platform begon.
 
-Ze ontving een Comeniusbeurs voor haar plan om een platform te ontwikkelen waarmee studenten al aan het begin van hun studie zouden leren om tekenen te gebruiken als communicatiemiddel en heeft de afgelopen anderhalf jaar onderzocht welke tekenmethodes geschikt zouden zijn voor studenten en docenten om te gebruiken tijdens hun studie. Door de werkvormen te categoriseren aan de hand van leerdoelen die weer gekoppeld zijn aan de taxonomie van ‘Betekenisvol leren’ (Dee Fink, 2003), kunnen zowel studenten als docenten gemakkelijk zoeken in welke situatie en met welk doel een tekenmethode te gebruiken is.
+Ze ontving een Comeniusbeurs voor haar plan om een platform te ontwikkelen waarmee studenten al aan het begin van hun studie zouden leren om tekenen te gebruiken als communicatiemiddel en heeft de afgelopen drie jaar onderzocht welke tekenmethodes geschikt zouden zijn voor studenten en docenten om te gebruiken tijdens hun studie. Door de werkvormen te categoriseren aan de hand van leerdoelen die weer gekoppeld zijn aan de taxonomie van ‘Betekenisvol leren’ (Dee Fink, 2003), kunnen zowel studenten als docenten gemakkelijk zoeken in welke situatie en met welk doel een tekenmethode te gebruiken is.
 
 Studenten van CMD en FDND hebben de afgelopen jaren de website [visualthinking.school](https://visualthinking.school/) ontworpen en ontwikkeld. Er is nu een nieuw ontwerp gemaakt bij CMD, waarmee de website een nieuwe structuur, een nieuw design en nieuwe functionaliteiten krijgt.
 
