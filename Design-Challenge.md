@@ -26,13 +26,12 @@ Studenten van CMD en FDND hebben de afgelopen jaren de website [visualthinking.s
 
 | Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
 | :----- | :----- | :----- | :----- | :----- |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
+| Aliya | [Sprint 2](https://github.com/AliyaHarding/the-client-website) | ... | ... | ... |
+| Aya | [Sprint 2](https://github.com/ayalefevere/the-client-website) | ... | ... | ... |
+| Emmanuel | [Sprint 2](https://github.com/emmatje/the-client-website) | ... | ... | ... |
+| Lou | [Sprint 2](https://github.com/Louavb/the-client-website) | ... | ... | ... |
+| Lyanne | [Sprint 2](https://github.com/lyannebos/the-client-website) | ... | ... | ... |
+| Lyndsey | [Sprint 2](https://github.com/Lyndsey07/the-client-website) | ... | ... | ... |
+| Sun | [Sprint 2](https://github.com/STLdevelopment/the-client-website) | ... | ... | ... |
 
 
